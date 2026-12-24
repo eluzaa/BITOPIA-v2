@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#05040f">
+<title>Bitopia | 1:1 online coding for kids and teens</title>
+<meta name="description" content="Explore coding projects for kids and teens, see how 1:1 mentorship works and book a free 30-minute parent call with Bitopia.">
+<link rel="icon" href="mark.svg"><link rel="preload" href="outfit.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="style.css"></head>
+<body>
+<svg style="position:absolute;width:0;height:0" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+<symbol id="calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 11h18m-14 5 3 2 6-5"/></symbol>
+<symbol id="layers" viewBox="0 0 24 24"><path d="m2 7 10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5"/></symbol></defs></svg>
+<main><div id="home">
+<header><a class="brand" href="#home"><img alt="" src="mark.svg">Bitopia</a>
+<nav id="nav"><a href="#paths">Learning paths</a><a href="#mentorship">How it works</a><a href="#founder">Our story</a><a href="#faq">FAQs</a></nav>
+<a class="btn small" href="#call">Book a free call</a><button id="menu" aria-label="Menu" aria-controls="nav" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M2 7h20M2 16h20"/></svg></button></header>
+
+<section class="hero">
+<canvas id="stars" aria-hidden="true"></canvas>
+<div class="solar" aria-hidden="true">
+<div class="orbit"></div>
+<div class="world"><canvas id="earth"></canvas></div>
+<div class="arc"></div><canvas id="moon" width="220" height="220"></canvas>
+</div>
+<div class="copy">
+<div class="eyebrow"><svg viewBox="0 0 24 24"><path d="m6 6-5 6 5 6M18 6l5 6-5 6M15 2 9 22"/></svg> 1:1 coding mentorship</div>
+<h1>Their ideas.<br><span>Their own code.</span></h1>
+<p>Online coding for kids and teens. Help your child turn an idea into a game, website or app they can build and explain.</p>
+<div class="actions"><a class="btn primary" href="#call"><svg><use href="#calendar"/></svg>Book a free call</a><a class="btn" id="explore" href="#paths"><svg><use href="#layers"/></svg>Explore paths</a></div>
+</div>
+<a class="scroll" href="#mentorship"><i></i>Scroll to explore</a>
+<button id="motion" aria-label="Pause motion" title="Pause motion"></button>
+</section></div>
+<div class="wrap">
+<div id="mentorship"><section id="flow" class="split"><canvas id="pour" aria-hidden="true"></canvas><div><div class="eyebrow">How it works</div><h2>One mentor. <br>Room to think.</h2>
+<p>In a private lesson, a mentor can slow down at the exact line where your child gets stuck. Here’s what that could sound like in a game project.</p>
+</div>
+<div class="trail"><div class="track"><i></i></div>
+<article><h3>Choose a rule</h3><p>“What should happen when the spaceship catches a star?” Your child decides how to play and breaks the idea into steps.</p></article>
+<article><h3>Find the bug</h3><p>“Why did one star give us ten points?” The mentor helps your child trace the score and test a fix.</p></article>
+<article><h3>Show what changed</h3><p>“Can you make a gold star worth double?” Ask your child to change the rule, run the game and explain the difference.</p></article></div></section></div>
+<section id="paths">
+<div class="eyebrow">Learning paths</div>
+<h2>What would they love to build?</h2>
+<p>Start with a skill they have today. Choose a path to try a sample project together.</p>
+<div class="choices"><button aria-pressed="true">First steps</button><button aria-pressed="false">Web creators</button><button aria-pressed="false">App builders</button></div>
+<div class="split project">
+<div id="path" aria-live="polite"></div>
+<div class="lab" tabindex="0" aria-label="Interactive project. Press Enter to enlarge."><div class="toolbar"><i></i><i></i><i></i><span id="filename"></span><button id="reset">Reset</button><button id="expand" aria-label="Expand project" title="Expand project"><svg viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></svg></button></div>
+<div id="demo"></div><div class="challenge"><small>MENTOR CHALLENGE</small><div id="prompt"></div><div class="fold"><div id="answer"></div><button id="hint" aria-controls="answer" aria-expanded="false">Pull down or tap for a hint</button></div></div></div>
+</div>
+</section>
+<section id="founder"><div class="story-stage"><div class="terminal"><div class="terminal-bar"><i></i><i></i><i></i><span>bitopia / founder.md</span></div><div class="story-copy"><div id="ripples" aria-hidden="true"></div><div class="eyebrow">Our story</div><h2>Why I started Bitopia</h2>
+<blockquote>It’s easy to celebrate a child’s first working game. I’m just as interested in what happens when someone asks, “Could we change the rules?”</blockquote>
+<p>Bitopia began as an idea in my second year of college. After teaching Python, web development and problem solving, I wanted to give kids the space to make their own decisions about what they build. For a beginner, that might mean inventing a game. For a teen, it could mean building a tool for their classmates and improving it after feedback.</p>
+<strong>Aditya Vikram Singh</strong><span>Founder, Bitopia</span></div></div></div></section>
+<section class="split" id="faq"><div><div class="eyebrow">Parent FAQs</div><h2>Before you book</h2><canvas id="hive" aria-hidden="true"></canvas></div>
+<div><details open><summary>Can my child start from scratch?</summary><p>Yes. A first project can be as simple as making an object move when a key is pressed. Bring an interest your child loves to the call, even if they’ve never written code.</p></details>
+<details><summary>What if they already know Python?</summary><p>Bring a project or describe something they’ve made. We can discuss what they can do independently and where they need help, from debugging to designing a more ambitious app.</p></details>
+<details><summary>How can I tell if they’re learning?</summary><p>Ask them to demonstrate a feature, explain a choice and change one small thing without following a tutorial. Save early versions to compare with later ones.</p></details>
+<details><summary>Does their work have to be public?</summary><p>A portfolio can start as a private folder with screenshots, code and a short explanation. Your child can show projects to family without creating a public profile.</p></details>
+<details><summary>How much do lessons cost?</summary><p>The introductory call is free. For current lesson fees, class length and availability, ask on the call or <a href="mailto:founderadi@bitopia.in?subject=Lesson%20fees">request pricing by email</a>.</p></details></div>
+</section></div>
+<section id="call"><div class="booking"><div class="eyebrow">Free 30-minute parent call</div><h2>Tell us what they’re curious about.</h2><p>We’ll talk about what your child has tried, pick a possible first project and discuss scheduling and fees.</p>
+<a class="btn primary" href="https://bitopia.in/schedule" target="_blank" rel="noopener"><svg><use href="#calendar"/></svg>Choose a time</a><p class="email">Prefer email? <a href="mailto:founderadi@bitopia.in">Contact the founder</a></p></div>
+</section>
+</main><footer><a class="brand" href="#home"><img alt="" src="mark.svg">Bitopia</a><a href="mailto:founderadi@bitopia.in">founderadi@bitopia.in</a><a href="mailto:founderadi@bitopia.in?subject=School%20partnership%20enquiry">School enquiries</a><a href="#home">Back to top</a></footer>
+<dialog aria-label="Expanded project"></dialog><script src="app.js"></script><script src="space.js"></script><script src="effects.js"></script></body></html>

@@ -1,0 +1,1 @@
+Earth maps: NASA imagery (public domain) via earth-visualization 1.1.0, MIT (c) 2025 Earth Visualization contributors.
